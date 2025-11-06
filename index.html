@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <span class="logo-icon">E</span>
+          <span class="logo-text">Account</span>
+        </div>
+        <nav class="sidebar-nav">
+          <ul>
+            <li>
+              <a href="#"
+                ><i class="fas fa-table-columns"></i> <span>Dashboard</span></a
+              >
+            </li>
+            <li>
+              <a href="#" class="active"
+                ><i class="fas fa-box-archive"></i> <span>Orders</span></a
+              >
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a>
+            </li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </aside>
+
+      <main class="main-content">
+        <header class="main-header">
+          <h1>Welcome back, Mavis</h1>
+          <div class="header-actions">
+            <i class="fas fa-bell notification-bell"></i>
+          </div>
+        </header>
+
+        <section class="filter-bar">
+          <div class="filter-tabs">
+            <a href="#" class="active">All</a>
+            <a href="#">Saved</a>
+            <a href="#">Recent</a>
+          </div>
+          <div class="filter-controls">
+            <select name="status">
+              <option value="all">All Status</option>
+              <option value="pending">Pending</option>
+              <option value="shipped">Shipped</option>
+              <option value="canceled">Canceled</option>
+            </select>
+            <select name="reports">
+              <option value="all">All Reports</option>
+              <option value="weekly">Weekly</option>
+              <option value="monthly">Monthly</option>
+            </select>
+            <button class="icon-button">
+              <i class="fas fa-print"></i>
+            </button>
+          </div>
+        </section>
+
+        <section class="orders-container">
+          <div class="orders-header">
+            <h3>List of Orders</h3>
+            <button class="icon-button">
+              <i class="fas fa-ellipsis-h"></i>
+            </button>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="orders-table">
+              <thead>
+                <tr>
+                  <th>Buyer</th>
+                  <th>Order ID</th>
+                  <th>Status</th>
+                  <th>Total</th>
+                  <th>Seller</th>
+                  <th>Order Time</th>
+                  <th>Total Orders</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user1/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Ekisagha Awolowo</span>
+                        <small>davidw@aol.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-pending">Pending</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller1/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Stephen Nasiru</span>
+                        <small>enugucity@aol.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">12</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user2/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Apeli Obubra</span>
+                        <small>penelope@gmail.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-shipped">Shipped</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller2/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Lydia Durojaiye</span>
+                        <small>calabarfinest@outlook.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">4</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user3/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Kelechi Ibe</span>
+                        <small>audreyp@protonmail.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-pending">Pending</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller3/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Rebecca Musa</span>
+                        <small>kanoroyalty@outlook.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">5</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user4/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Ogechi Anunobi</span>
+                        <small>gabriel@outlook.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-shipped">Shipped</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller4/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Hannah Nwachukwu</span>
+                        <small>zoeyb@hotmail.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">1</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user5/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Chukwudi Eze</span>
+                        <small>igboekwenu@yandex.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-canceled">Canceled</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller5/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Philip Ike</span>
+                        <small>scarlett@aol.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">6</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user6/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Zainab Idris</span>
+                        <small>oliviap@zoho.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-pending">Pending</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller6/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Martha Opuene</span>
+                        <small>katsinahospitality@yahoo.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">5</td>
+                </tr>
+                <tr>
+                  <td data-label="Buyer">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/user7/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Rashida Nasiru</span>
+                        <small>kwaraharmony@mail.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order ID">556 0432 643</td>
+                  <td data-label="Status">
+                    <span class="status-tag status-shipped">Shipped</span>
+                  </td>
+                  <td data-label="Total Spent">N 37,000</td>
+                  <td data-label="Seller">
+                    <div class="user-info">
+                      <img
+                        src="https://picsum.photos/seed/seller7/40/40"
+                        alt="avatar"
+                        class="avatar"
+                      />
+                      <div class="user-details">
+                        <span>Lydia Amaechee</span>
+                        <small>calabarfinest@icloud.com</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td data-label="Order Time">18/11/2024</td>
+                  <td data-label="Total Orders">10</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pagination">
+            <a href="#" class="pagination-nav"
+              ><i class="fas fa-arrow-left"></i> Prev</a
+            >
+            <div class="pagination-links">
+              <a href="#">1</a>
+              <a href="#">2</a>
+              <span>...</span>
+              <a href="#">5</a>
+              <a href="#">6</a>
+            </div>
+            <a href="#" class="pagination-nav"
+              >Next <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
